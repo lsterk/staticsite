@@ -4,3 +4,6 @@ _site/
 # ruby
 vendor/
 Gemfile.lock
+
+# files
+**/.DS_Store
