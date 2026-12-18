@@ -9,6 +9,8 @@ title: "Christmas Letter 2026"
   <meta property="og:image" content="assets/img/2026/preview.jpeg" />
   <meta name="robots" content="noindex">
 </head>
+Be sure to come back soon when we have our pictures uploaded!
+
 All those things you hear about having kids? Well, they’re all true. We think she’s the most beautiful thing in the world, and sometimes all we do is stare at her. It’s a lot harder to go anywhere. We can barely get in a hot meal before she wants to be picked up. And it is different when it’s your own baby.
 
 2026 feels like two different years. Year 1: Pregnancy. Year 2: Lydia. And not even in a Part 1 / Part 2 kind of way. Rather, all the days since Lydia was born have so eclipsed the days before that it feels like it happened to two different Landon and Raes.
