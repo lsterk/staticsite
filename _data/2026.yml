@@ -64,8 +64,8 @@ carousels:
     - src: assets/img/2026/07shower/ca2.jpg
     - src: assets/img/2026/07shower/ca3.jpg
   baptism:
-    - src: assets/img/2026/11/1.jpg
     - src: assets/img/2026/11/2.jpg
+    - src: assets/img/2026/11/1.jpg
     - src: assets/img/2026/11/3.jpg
     - src: assets/img/2026/11/4.jpg
   
