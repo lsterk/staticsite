@@ -71,14 +71,14 @@ We rounded out the spring during Memorial Day weekend with a Bible Study retreat
 ## Summer
 We squeezed in several weeks of travel this summer before the impending August due date. First, we went to Washington D.C. for a long weekend with Calvin friends. Our biennial trips are always filled with great conversation and a reminder that we made great choices in our college friends!
 
+In addition to the D.C. experiences with our whole group–museums on the National Mall, eating great Ethiopian food, going to the Zoo–Landon also ensured that the two of us would visit the Steven F. Udvar-Hazy Center. (Don’t worry if you have no idea what that is. Rae didn’t either!) It’s a special hangar that’s part of the Smithsonian’s Air & Space Museum with hundreds of aircrafts, including the best-known Discovery space shuttle. It’s also not near downtown, but a full 45 minutes outside of D.C. where we would be staying with our group. Fear not, Landon made sure we flew into the Dulles airport, just 2-3 miles away, and came in a day early. Nothing would stand in his way; the man loves his aircrafts.
+
 <!-- Carousel: DC -->
 {% include swiper.html slides=site.data.2026.carousels.dc %}
 
-In addition to the D.C. experiences with our whole group–museums on the National Mall, eating great Ethiopian food, going to the Zoo–Landon also ensured that the two of us would visit the Steven F. Udvar-Hazy Center. (Don’t worry if you have no idea what that is. Rae didn’t either!) It’s a special hangar that’s part of the Smithsonian’s Air & Space Museum with hundreds of aircrafts, including the best-known Discovery space shuttle. It’s also not near downtown, but a full 45 minutes outside of D.C. where we would be staying with our group. Fear not, Landon made sure we flew into the Dulles airport, just 2-3 miles away, and came in a day early. Nothing would stand in his way; the man loves his aircrafts.
-
 After saying goodbye to our friends, we took a quick jaunt down the Yellow line to Alexandria, VA where we spent a night with friends Kyra and Alec. It was our first chance to visit them on the East coast since their wedding and move. In under 24 hours we managed to get dinner and ice cream, stay up too late talking, grab coffee and pastries, and try to work remotely before heading back to the airport for a flight to Des Moines. There, we got to spend a week with Rae’s family and threw the Iowa baby shower (more about that below).
 
-Less than a week after we returned to California, we hopped in a rental car bound for the Ashland Shakespeare Festival. We saw King Henry IV: Part I and The Taming of the Shrew. If you’re unfamiliar, King Henry IV: Part I is the most enjoyable of Shakespeare’s histories (Rae would argue), because it’s a spirited coming-of-age story about father figures, independence, and responsibility. Both plays were enjoyable and these few days felt like a babymoon, even though we didn’t plan it that way. From staying in a chateau-style AirBnb, eating fancy dinners, and seeing great theater, Ashland was the perfect “last” romantic getaway.
+Less than a week after we returned to California, we hopped in a rental car bound for the Ashland Shakespeare Festival. We saw _King Henry IV: Part I_ and _The Taming of the Shrew_. If you’re unfamiliar, _King Henry IV: Part I_ is the most enjoyable of Shakespeare’s histories (Rae would argue), because it’s a spirited coming-of-age story about father figures, independence, and responsibility. Both plays were enjoyable and these few days felt like a babymoon, even though we didn’t plan it that way. From staying in a chateau-style AirBnb, eating fancy dinners, and seeing great theater, Ashland was the perfect “last” romantic getaway.
 
 <!-- Carousel: Oregon -->
 {% include swiper.html slides=site.data.2026.carousels.oregon %}
@@ -92,12 +92,18 @@ Between our travels, summer was also the season of baby showers! Rae’s coworke
 
 Between traveling, baby showers, and our full time jobs any remaining free time was spent on rearranging our house. It turns out that before you can get things ready for a baby, you need to clean, purge, rearrange, and generally turn the whole house upside down. Or maybe that’s just what Rae felt she needed to do? As it was, Rae’s pretty sure she touched every single object in our house, sometimes moving things multiple times, to make space for baby stuff. It feels like we moved this year even though we didn’t change addresses. We also prepped in the usual ways.
 
+<!-- Carousel: Baby prep -->
+{% include swiper.html slides=site.data.2026.carousels.prep %}
+
 Here are Rae’s top baby prep recommendations:
-- Books: Expecting Better, Real Food for Pregnancy, Birth Vibes (audiobook was great!), and Active Birth.
-- Bridget Teyler’s Built to Birth course
+- Books: _Expecting Better_, _Real Food for Pregnancy_, _Birth Vibes_ (the audiobook was great!), and _Active Birth_.
+- Bridget Teyler’s _Built to Birth_ course
 - Exercise as much as you can! Rae continued to teach barre until about 8 days before our baby was born. It helped immensely and she found that “having” to go to teach ensured she didn’t skip on those days she really wasn’t feeling like it. It helped with back/hip pain, energy, stamina, and confidence.
 
 Still, nothing *actually* prepares you to wake up from a nap 2 days before your due date, move to get out of bed, and have your water break… in your bed. Rae quickly checked Landon’s location on her phone and saw he was almost home from work. Once he was in the door, Rae could still hardly believe what she was saying, and then ba-da-bing ba-da-boom (anyone who has had a baby knows that is definitely not the whole story, but as we said earlier, we’re not going to go in depth...) the following afternoon our baby was in our arms.
+
+<!-- Carousel: Birth -->
+{% include swiper.html slides=site.data.2026.carousels.birth %}
 
 ## Fall
 And so a whole new 2026 began! After a two-night hospital stay, it was time to head home. We undertook the shockingly difficult tasks of 1) putting clothes on a newborn and 2) putting a newborn in a car seat. And that was just the first day. Add to that list the next “firsts” in those early weeks: the first bath, going to the doctor, going to church, nursing in public, eating at a restaurant, and putting on a baby carrier. We mastered everything over time, approaching each “first” with the same attitude: panic. Just kidding, Landon and Lydia were measured about it all.
