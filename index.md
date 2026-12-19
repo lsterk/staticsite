@@ -30,7 +30,7 @@ So maybe I should have written the January-August part of the letter then–reco
 
 Don’t get me wrong, I’m happy to share all about my experience, name my fears, and, of course, continue to call out sexism. But I won't do it here, in this year’s letter. In terms of our year, what shaped us, what matters now as we look back–well, let’s just say it comes from a new perspective.
 
-So, buckle up! This is a long one. Google thinks it’ll take 11-12 minutes of your time, but since you’re already this far it’s maybe 8-9 minutes more. Make yourself a cup of cocoa, grab a snacky treat, and let’s catch up :)
+So, buckle up! This is a long one. Make yourself a cup of cocoa, grab a snacky treat, and let’s catch up :)
 
 ## Winter
 Last year, about this time, we had found out about our pregnancy, but chose to keep it a secret until we had made it past 8 weeks. We thought someone in our families would _for sure_ say something over Christmas, but both sides get an award for being very considerate and not asking nose-y questions. We also knew that Rae’s parents, Dick and Becky, would be visiting mid-January and chose to surprise all four of our parents in person with the news then. And surprised they were! It was special to tell them at the same time at one of our favorite Italian restaurants.
@@ -119,7 +119,7 @@ As everyone says, time is different now. The hours feel long sometimes, but the 
 
 We don’t have a conclusion except to say that we are still in our baby bubble. There is no ending, only hours and days like this one to come. Ordinary days of feeding, reading, singing, and playing.
 
-Merry Christmas and Happy New Year from our family of three.s
+Merry Christmas and Happy New Year from our family of three.
 
 Love,
 Rae, Landon, and Lydia
