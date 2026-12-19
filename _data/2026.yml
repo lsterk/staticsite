@@ -1,0 +1,72 @@
+carousels:
+  mendocino:
+    - src: assets/img/2026/01/m/2026-01-18_084453.jpg
+      # caption: "Rae watching the whales"
+    - src: assets/img/2026/01/m/2026-01-18_160438.jpg
+    - src: assets/img/2026/01/m/2026-01-18_210934.jpg
+    - src: assets/img/2026/01/m/2026-01-18_212515.jpg
+    - src: assets/img/2026/01/m/2026-01-19_201056.jpg
+    - src: assets/img/2026/01/m/2026-01-19_205213.jpg
+    - src: assets/img/2026/01/m/2026-01-19_215742.jpg
+  notebook:
+    - src: assets/img/2026/02nb/01.jpg
+    - src: assets/img/2026/02nb/02.jpg
+    - src: assets/img/2026/02nb/03.jpg
+  spring:
+    - src: assets/img/2026/03/02.jpg
+    - src: assets/img/2026/03/03.jpg
+    - src: assets/img/2026/04/sg.jpg
+    - src: assets/img/2026/04/cake.jpg
+    - src: assets/img/2026/04/r.jpg
+  maui:
+    - src: assets/img/2026/04/2026-04-07_214737.jpg
+    - src: assets/img/2026/04/2026-04-07_222259.jpg
+    - src: assets/img/2026/04/2026-04-07_222303.jpg
+    - src: assets/img/2026/04/2026-04-09_094945.jpg
+    - src: assets/img/2026/04/2026-04-09_113457.jpg
+    - src: assets/img/2026/04/2026-04-09_213533.jpg
+    - src: assets/img/2026/04/2026-04-11_020026.jpg
+    - src: assets/img/2026/04/2026-04-11_095716.jpg
+    - src: assets/img/2026/04/2026-04-11_184226.jpg
+    - src: assets/img/2026/04/2026-04-12_042203.jpg
+    - src: assets/img/2026/04/2026-04-12_042312.jpg
+    - src: assets/img/2026/04/2026-04-12_042431.jpg
+    - src: assets/img/2026/04/2026-04-12_042442.jpg
+    - src: assets/img/2026/04/2026-04-12_044159.jpg
+
+# june photos
+  dc:
+    - src: assets/img/2026/06/dc1.jpg
+    - src: assets/img/2026/06/dc2.jpg
+    - src: assets/img/2026/06/dc3.jpg
+    - src: assets/img/2026/06/dc4.jpg
+    - src: assets/img/2026/06/dc5.jpg
+  oregon:
+    - src: assets/img/2026/07/ash1.jpg
+    - src: assets/img/2026/07/ash2.jpg
+    - src: assets/img/2026/07/ash3.jpg
+    - src: assets/img/2026/07/ash4.jpg
+    - src: assets/img/2026/07/ash5.jpg
+    - src: assets/img/2026/07/til1.jpg
+    - src: assets/img/2026/07/til2.jpg
+  showers:
+    - src: assets/img/2026/06shower/ca1.jpg
+    - src: assets/img/2026/06shower/ca2.jpg
+    - src: assets/img/2026/06shower/ca3.jpg
+    - src: assets/img/2026/06shower/1.jpg
+    - src: assets/img/2026/06shower/2.jpg
+    - src: assets/img/2026/06shower/3.jpg
+    - src: assets/img/2026/06shower/4.jpg
+    - src: assets/img/2026/06shower/5.jpg
+    - src: assets/img/2026/06shower/6.jpg
+    - src: assets/img/2026/06shower/7.jpg
+    - src: assets/img/2026/06shower/8.jpg
+    - src: assets/img/2026/07shower/ca1.jpg
+    - src: assets/img/2026/07shower/ca2.jpg
+    - src: assets/img/2026/07shower/ca3.jpg
+  baptism:
+    - src: assets/img/2026/11/1.jpg
+    - src: assets/img/2026/11/2.jpg
+    - src: assets/img/2026/11/3.jpg
+    - src: assets/img/2026/11/4.jpg
+  
