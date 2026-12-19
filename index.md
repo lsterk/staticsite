@@ -33,9 +33,9 @@ Don’t get me wrong, I’m happy to share all about my experience, name my fear
 So, buckle up! This is a long one. Google thinks it’ll take 11-12 minutes of your time, but since you’re already this far it’s maybe 8-9 minutes more. Make yourself a cup of cocoa, grab a snacky treat, and let’s catch up :)
 
 ## Winter
-Last year, about this time, we had found out about our pregnancy, but chose to keep it a secret until we had made it past 8 weeks. We thought someone in our families would for sure say something over Christmas, but both sides get an award for being very considerate and not asking nose-y questions. We also knew that Rae’s parents, Dick and Becky, would be visiting mid-January and chose to surprise all four of our parents in person with the news then. And surprised they were! It was special to tell them at the same time at one of our favorite Italian restaurants.
+Last year, about this time, we had found out about our pregnancy, but chose to keep it a secret until we had made it past 8 weeks. We thought someone in our families would _for sure_ say something over Christmas, but both sides get an award for being very considerate and not asking nose-y questions. We also knew that Rae’s parents, Dick and Becky, would be visiting mid-January and chose to surprise all four of our parents in person with the news then. And surprised they were! It was special to tell them at the same time at one of our favorite Italian restaurants.
 
-After our big announcement, we traveled to Mendocino, CA with Dick and Becky. We didn’t expect that our weekend to “get-out-of town” would take us as far out of town as it did. The winding road through the mountains and the sparsely populated area were unexpected, but we welcomed the retreat from the busy city. From our scenic, oceanside AirBnb, we saw several whales. We then saw many more from a viewpoint near Russian Gulch State Park. Our Alaska binoculars were put to good use!
+After our big announcement, we traveled to Mendocino, CA with Dick and Becky. We didn’t anticipate that our weekend to “get-out-of town” would take us as far out of town as it did. The winding road through the mountains and the sparsely populated area were unexpected, but we welcomed the retreat from the busy city. From our scenic, oceanside AirBnb, we saw several whales. We then saw many more from a viewpoint near Russian Gulch State Park. Our Alaska binoculars were put to good use!
 
 <!-- Carousel: Mendocino -->
 {% include swiper.html slides=site.data.2026.carousels.mendocino %}
@@ -44,7 +44,7 @@ The week after Rae’s parents left, we had another visit from our good friends,
 
 ![Visiting the Redwoods with Kyra and Alec](assets/img/2026/01/ak/0.jpg)
 
-Now about some tickets that did not go to waste this year. Maybe you’ll remember Rae’s 2024 recommendation for The Notebook: The Broadway Musical Soundtrack? If you still haven't had a chance to listen, you can take this as a sign! Rae went twice in San Francisco; once with Landon and once with church friends. She cried (wept?) both times.
+Now about some tickets that did _not_ go to waste this year. Maybe you’ll remember Rae’s 2024 recommendation for _The Notebook: The Broadway Musical Soundtrack_? If you still haven't had a chance to listen, you can take this as a sign! Rae went twice in San Francisco; once with Landon and once with church friends. She cried (wept?) both times.
 
 <!-- Carousel: Notebook -->
 {% include swiper.html slides=site.data.2026.carousels.notebook %}
@@ -64,14 +64,14 @@ In April, we traveled to Maui for a week with Rae’s parents and sister, Anna. 
 
 In May, we traveled to Iowa for our niece’s adoption. We loved getting to know this special girl last Christmas and were excited to welcome her into the Gernant family as niece and granddaughter #1. She’s precocious and a burst of energy, bringing us lots of joy when we’re together.
 
-We rounded out the spring during Memorial Day weekend with a Bible Study retreat to the redwoods near Santa Cruz. It had been both an ongoing desire and challenge to make something work for our busy group, but we finally put something on the calendar this year. The short weekend was one of the most rejuvenating and restorative experiences Rae had had in a long time, featuring a Saturday morning to just sit in the redwoods, drink coffee, and read Telling the Truth: The Gospel as Tragedy, Comedy, and Fairy Tale by Frederick Buechner. Our group also did a zipline/ropes course, went on a hike, shared meals and devotionals, watched VeggieTales: The Lord of the Beans, and played a lot of Sushi Go: Party!.
+We rounded out the spring during Memorial Day weekend with a Bible Study retreat to the redwoods near Santa Cruz. It had been both an ongoing desire and challenge to make something work for our busy group, but we finally put something on the calendar this year. The short weekend was one of the most rejuvenating and restorative experiences Rae had had in a long time, featuring a Saturday morning to just sit in the redwoods, drink coffee, and read _Telling the Truth: The Gospel as Tragedy, Comedy, and Fairy Tale_ by Frederick Buechner. Our group also did a zipline/ropes course, went on a hike, shared meals and devotionals, watched _VeggieTales: The Lord of the Beans_, and played a lot of _Sushi Go: Party!_.
 
 ![Hiking during our Bible Study retreat](assets/img/2026/05/0.jpg)
 
 ## Summer
 We squeezed in several weeks of travel this summer before the impending August due date. First, we went to Washington D.C. for a long weekend with Calvin friends. Our biennial trips are always filled with great conversation and a reminder that we made great choices in our college friends!
 
-In addition to the D.C. experiences with our whole group–museums on the National Mall, eating great Ethiopian food, going to the Zoo–Landon also ensured that the two of us would visit the Steven F. Udvar-Hazy Center. (Don’t worry if you have no idea what that is. Rae didn’t either!) It’s a special hangar that’s part of the Smithsonian’s Air & Space Museum with hundreds of aircrafts, including the best-known Discovery space shuttle. It’s also not near downtown, but a full 45 minutes outside of D.C. where we would be staying with our group. Fear not, Landon made sure we flew into the Dulles airport, just 2-3 miles away, and came in a day early. Nothing would stand in his way; the man loves his aircrafts.
+In addition to the D.C. experiences with our whole group–museums on the National Mall, eating great Ethiopian food, going to the Zoo–Landon also ensured that the two of us would visit the Steven F. Udvar-Hazy Center. (Don’t worry if you have no idea what that is. Rae didn’t either!) It’s a special hangar that’s part of the Smithsonian’s Air & Space Museum with hundreds of aircrafts, including the best-known _Discovery_ space shuttle. It’s also not near downtown, but a full 45 minutes outside of D.C. where we would be staying with our group. Fear not, Landon made sure we flew into the Dulles airport, just 2-3 miles away, and came in a day early. Nothing would stand in his way; the man loves his aircrafts.
 
 <!-- Carousel: DC -->
 {% include swiper.html slides=site.data.2026.carousels.dc %}
@@ -83,14 +83,14 @@ Less than a week after we returned to California, we hopped in a rental car boun
 <!-- Carousel: Oregon -->
 {% include swiper.html slides=site.data.2026.carousels.oregon %}
 
-From Ashland, we continued our drive up the coast toward Newberg, Oregon for Landon’s cousin’s wedding. Our next stop along the way–which was actually very out of the way–was the Tillamook factory. As big fans of their delicious ice cream and cheese, we had high expectations, which were somewhat dashed by an underwhelming factory tour (the ice cream is made at another location!). The cheese tasting was decent, while the ice cream, as always, was incredible. We don’t recommend the extra drive just to go to the factory, but maybe bigger cheese fans than us would enjoy it more. Not to compare a wedding to a cheese tour, but the wedding was much better, and we loved seeing Landon’s family for a much happier occasion.
+From Ashland, we continued our drive up the coast toward Newberg, Oregon for Landon’s cousin’s wedding. Our next stop along the way–which was actually very out of the way–was the Tillamook factory. As big fans of their delicious ice cream and cheese, we had high expectations, which were somewhat dashed by an underwhelming factory tour (the ice cream is made at another location!). The cheese tasting was decent, while the ice cream, as always, was incredible. We don’t recommend the extra drive just to go to the factory, but maybe bigger cheese fans than us would enjoy it more. Not to compare a wedding to a cheese tour, but the wedding was _much_ better, and we loved seeing Landon’s family for a much happier occasion.
 
 Between our travels, summer was also the season of baby showers! Rae’s coworkers threw us one shortly after school let out, we celebrated with the Gernant family and friends in Iowa in late June, and once more with the Sterk family and friends in California in late July. We loved the Iowa “Locally Grown: Farmer’s Market” and California “Ciao, Baby” themes, which felt both very fun and very us. Thank you to everyone who showered us with love, gifts, and encouragement as we got everything ready for our little girl.
 
 <!-- Carousel: Baby Showers -->
 {% include swiper.html slides=site.data.2026.carousels.showers %}
 
-Between traveling, baby showers, and our full time jobs any remaining free time was spent on rearranging our house. It turns out that before you can get things ready for a baby, you need to clean, purge, rearrange, and generally turn the whole house upside down. Or maybe that’s just what Rae felt she needed to do? As it was, Rae’s pretty sure she touched every single object in our house, sometimes moving things multiple times, to make space for baby stuff. It feels like we moved this year even though we didn’t change addresses. We also prepped in the usual ways.
+Between traveling, baby showers, and our full time jobs any _remaining_ free time was spent on rearranging our house. It turns out that before you can get things ready for a baby, you need to clean, purge, rearrange, and generally turn the whole house upside down. Or maybe that’s just what Rae felt she needed to do? As it was, Rae’s pretty sure she touched every single object in our house, sometimes moving things multiple times, to make space for baby stuff. It feels like we moved this year even though we didn’t change addresses. We also prepped in the usual ways.
 
 <!-- Carousel: Baby prep -->
 {% include swiper.html slides=site.data.2026.carousels.prep %}
@@ -108,7 +108,7 @@ Still, nothing *actually* prepares you to wake up from a nap 2 days before your 
 ## Fall
 And so a whole new 2026 began! After a two-night hospital stay, it was time to head home. We undertook the shockingly difficult tasks of 1) putting clothes on a newborn and 2) putting a newborn in a car seat. And that was just the first day. Add to that list the next “firsts” in those early weeks: the first bath, going to the doctor, going to church, nursing in public, eating at a restaurant, and putting on a baby carrier. We mastered everything over time, approaching each “first” with the same attitude: panic. Just kidding, Landon and Lydia were measured about it all.
 
-Our first “official” outing that wasn’t going to the doctor, Landon’s parent’s house, or church was to a book release party for one of Rae’s favorite authors, Sabaa Tahir. The book release was for Empire, the sequel to a fantasy book Rae recommended last year, Heir. In one fell swoop, we managed to make this outing the first time we changed a diaper in a car trunk, nursed in public, and ate at a restaurant with a baby. Every time we do anything baby-related for the first time, we feel a little lighter after. It actually does get easier.
+Our first “official” outing that wasn’t going to the doctor, Landon’s parent’s house, or church was to a book release party for one of Rae’s favorite authors, Sabaa Tahir. The book release was for _Empire_, the sequel to a fantasy book Rae recommended last year, _Heir_. In one fell swoop, we managed to make this outing the first time we changed a diaper in a car trunk, nursed in public, and ate at a restaurant with a baby. Every time we do anything baby-related for the first time, we feel a little lighter after. It actually does get easier.
 
 Aside from the “firsts,” our new life is mostly on a loop. We’re getting the hang of everything and grateful for all the encouragement and support we’ve received. Thank you to everyone who has blessed us with meals and come over to spend time with us. A special thank you to all Rae’s friends who willingly listened to all her pregnancy and postpartum rants. We’re also so grateful for our family, near and far. Rae’s mom has visited California three times since August, and her dad and sister have visited twice. Most recently, they came to town for Lydia’s baptism over Thanksgiving. Landon’s parents generously hosted us for a delicious meal and everyone had lots of time to hold and play with the baby.
 
@@ -119,12 +119,14 @@ As everyone says, time is different now. The hours feel long sometimes, but the 
 
 We don’t have a conclusion except to say that we are still in our baby bubble. There is no ending, only hours and days like this one to come. Ordinary days of feeding, reading, singing, and playing.
 
-Here’s to continuing to find joy in every moment! Merry Christmas and Happy New Year.
+Merry Christmas and Happy New Year from our family of three.s
 
 Love,
 Rae, Landon, and Lydia
 
 ![](assets/img/2026/preview.jpeg)
+
+Read our [2025 digital card](cards/2025/index.html?utm_source=2026card)
 
 <!-- prime all of the swipers -->
 <script>
