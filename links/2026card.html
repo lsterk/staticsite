@@ -1,3 +1,4 @@
+<!doctype html>
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRXM4VXMGB"></script>
     <script>
@@ -7,7 +8,36 @@
 
         gtag('config', 'G-DRXM4VXMGB');
     </script>
-</head>
-<meta http-equiv="refresh" content="0; url=https://lsterk.github.io/staticsite/" />
+    <!-- preserve redirect -->
+    <script>
+    (function () {
+      const target = new URL("https://lsterk.github.io/staticsite/");
+      const incoming = new URLSearchParams(window.location.search);
 
-<p><a href="https://lsterk.github.io/staticsite/">Click here to load the 2026 card!</a></p>
+      // Preserve all incoming UTM parameters if present.
+      for (const [key, value] of incoming.entries()) {
+        if (key.startsWith("utm_") && value) {
+          target.searchParams.set(key, value);
+        }
+      }
+
+      // Fallback if the page was opened without utm_source.
+      if (!target.searchParams.get("utm_source")) {
+        target.searchParams.set("utm_source", "redirect");
+      }
+
+      // Keep the fallback link in sync for users/crawlers that don't auto-redirect.
+      window.addEventListener("DOMContentLoaded", function () {
+        const link = document.getElementById("fallback-link");
+        if (link) {
+          link.href = target.toString();
+        }
+      });
+
+      window.location.replace(target.toString());
+    })();
+  </script>
+</head>
+<meta http-equiv="refresh" content="0; url=https://lsterk.github.io/staticsite/?utm_source=redirect" />
+
+<p><a id="fallback-link" href="https://lsterk.github.io/staticsite/?utm_source=click">Click here to load the 2026 card!</a></p>
