@@ -9,7 +9,7 @@ title: "Christmas Letter 2026"
   <meta property="og:image" content="assets/img/2026/preview.jpeg" />
   <meta name="robots" content="noindex">
 </head>
-All those things you hear about having kids? Well, they’re all true. We think she’s the most beautiful thing in the world, and sometimes all we do is stare at her. It’s a lot harder to go anywhere. We can barely get in a hot meal before she wants to be picked up. And it is different when it’s your own baby.
+All those things you hear about having kids? Well, they’re all true. We think she’s the most beautiful thing in the world, and sometimes all we do is stare at her. It’s a lot harder to go anywhere. We can barely get in a hot meal before she wants to be picked up. And it _is_ different when it’s your own baby.
 
 2026 feels like two different years. Year 1: Pregnancy. Year 2: Lydia. And not even in a Part 1 / Part 2 kind of way. Rather, all the days since Lydia was born have so eclipsed the days before that it feels like it happened to two different Landon and Raes.
 
@@ -84,9 +84,9 @@ Between our travels, summer was also the season of baby showers! Rae’s coworke
 Between traveling, baby showers, and our full time jobs any remaining free time was spent on rearranging our house. It turns out that before you can get things ready for a baby, you need to clean, purge, rearrange, and generally turn the whole house upside down. Or maybe that’s just what Rae felt she needed to do? As it was, Rae’s pretty sure she touched every single object in our house, sometimes moving things multiple times, to make space for baby stuff. It feels like we moved this year even though we didn’t change addresses. We also prepped in the usual ways.
 
 Here are Rae’s top baby prep recommendations:
-Books: Expecting Better, Real Food for Pregnancy, Birth Vibes (audiobook was great!), and Active Birth.
-Bridget Teyler’s Built to Birth course
-Exercise as much as you can! Rae continued to teach barre until about 8 days before our baby was born. It helped immensely and she found that “having” to go to teach ensured she didn’t skip on those days she really wasn’t feeling like it. It helped with back/hip pain, energy, stamina, and confidence.
+- Books: Expecting Better, Real Food for Pregnancy, Birth Vibes (audiobook was great!), and Active Birth.
+- Bridget Teyler’s Built to Birth course
+- Exercise as much as you can! Rae continued to teach barre until about 8 days before our baby was born. It helped immensely and she found that “having” to go to teach ensured she didn’t skip on those days she really wasn’t feeling like it. It helped with back/hip pain, energy, stamina, and confidence.
 
 Still, nothing *actually* prepares you to wake up from a nap 2 days before your due date, move to get out of bed, and have your water break… in your bed. Rae quickly checked Landon’s location on her phone and saw he was almost home from work. Once he was in the door, Rae could still hardly believe what she was saying, and then ba-da-bing ba-da-boom (anyone who has had a baby knows that is definitely not the whole story, but as we said earlier, we’re not going to go in depth...) the following afternoon our baby was in our arms.
 
