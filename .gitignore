@@ -7,3 +7,6 @@ Gemfile.lock
 
 # files
 **/.DS_Store
+
+# scripts
+venv/

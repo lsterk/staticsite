@@ -9,8 +9,6 @@ title: "Christmas Letter 2026"
   <meta property="og:image" content="assets/img/2026/preview.jpeg" />
   <meta name="robots" content="noindex">
 </head>
-Be sure to come back soon when we have our pictures uploaded!
-
 All those things you hear about having kids? Well, they’re all true. We think she’s the most beautiful thing in the world, and sometimes all we do is stare at her. It’s a lot harder to go anywhere. We can barely get in a hot meal before she wants to be picked up. And it is different when it’s your own baby.
 
 2026 feels like two different years. Year 1: Pregnancy. Year 2: Lydia. And not even in a Part 1 / Part 2 kind of way. Rather, all the days since Lydia was born have so eclipsed the days before that it feels like it happened to two different Landon and Raes.
@@ -45,7 +43,6 @@ Now about some tickets that did not go to waste this year. Maybe you’ll rememb
 ## Spring
 Come March, we’d finally shared our baby news with everyone at work, church, and in our daily lives. We were unprepared for just how excited people were for us, and this excitement was extremely helpful for Rae. The voices in her head were pretty terrifying during the first trimester, and she had a lot of worries she didn’t know how to talk about. But once people knew, there were so many voices of joy and love, which provided a much needed counterbalance to her fears. Thank you to anyone and everyone who blessed us in this way! You probably have no idea how much it meant.
 
-<!-- ![Sonogram](assets/img/2026/04/sg.jpg) -->
 <!-- Carousel: Spring -->
 {% include swiper.html slides=site.data.2026.carousels.spring %}
 
